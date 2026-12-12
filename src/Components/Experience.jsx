@@ -5,7 +5,7 @@ import SpotlightCard from "./SpotlightCard";
 
 const experiences = [
   {
-    role: "Junior Backend Developer Intern",
+    role: "Junior Software Engineer",
     company: "Hopefelt Foundation",
     location: "",
     duration: "Jun 2026 – Aug 2026",
