@@ -36,12 +36,7 @@ export default function Contact() {
           <h3 className="relative text-2xl font-bold tracking-tight md:text-4xl">
             Let&apos;s build something <span className="text-gradient">reliable</span> together.
           </h3>
-          <a
-            href="mailto:muneeburrahman096@gmail.com"
-            className="btn-shine relative mt-7 inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-violet-500 to-cyan-400 px-7 py-3 text-sm font-semibold text-black shadow-lg shadow-violet-500/30 transition hover:scale-105"
-          >
-            Say hello <FiArrowUpRight />
-          </a>
+          
         </div>
       </Reveal>
 
