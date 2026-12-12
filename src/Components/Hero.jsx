@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { FiArrowDown, FiArrowRight } from "react-icons/fi";
 
-const ROLES = ["DevOps Engineer", ".NET Core Developer", "CI/CD & Cloud Builder"];
+const ROLES = ["DevOps Engineer", ".NET Core Developer", "CI/CD & Cloud Builder","AI/ML Engineer"];
 
 const terminalLines = [
   { cmd: true, text: "docker build -t portfolio ." },
